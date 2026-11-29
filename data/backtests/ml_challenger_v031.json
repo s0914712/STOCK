@@ -4,7 +4,7 @@
   "dataSource": "TWSE STOCK_DAY + FMTQIK",
   "universe": "same six-sector / eighteen-stock proxy universe as v0.3",
   "leakageRule": "training row is eligible only after its 5-trading-day target is observable",
-  "generatedAt": "2026-11-22T09:27:41.658409+00:00",
+  "generatedAt": "2026-11-29T09:56:21.214977+00:00",
   "featureNames": [
     "momentum5",
     "momentum10",
@@ -24,27 +24,27 @@
   ],
   "label": "P(5d sector return > 5d TAIEX return)",
   "horizonTradingDays": 5,
-  "matureSamples": 3702,
-  "dateCount": 617,
-  "trainedThrough": "2026-11-13",
-  "labelThrough": "2026-11-20",
-  "validationSplitDate": "2026-05-14",
-  "validationSamples": 744,
+  "matureSamples": 3732,
+  "dateCount": 622,
+  "trainedThrough": "2026-11-20",
+  "labelThrough": "2026-11-27",
+  "validationSplitDate": "2026-05-20",
+  "validationSamples": 750,
   "validation": {
     "baseline": {
-      "brier": 0.24958937558729194,
-      "logloss": 0.6923239095608177,
-      "rocAuc": 0.5242330245909343
+      "brier": 0.2499095858101918,
+      "logloss": 0.6929648487516683,
+      "rocAuc": 0.5136332239067429
     },
     "lightgbm": {
-      "brier": 0.28710772663858675,
-      "logloss": 0.7837747489865451,
-      "rocAuc": 0.4765189475282532
+      "brier": 0.2958476167132752,
+      "logloss": 0.8078068769786017,
+      "rocAuc": 0.472017888043068
     },
     "xgboost": {
-      "brier": 0.2774643898010254,
-      "logloss": 0.7553260326385498,
-      "rocAuc": 0.4666276219604781
+      "brier": 0.28712761402130127,
+      "logloss": 0.7778618335723877,
+      "rocAuc": 0.4482193848848885
     }
   }
 }
