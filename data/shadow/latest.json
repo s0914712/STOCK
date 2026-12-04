@@ -1,9 +1,9 @@
 {
   "shadowVersion": "v0.2",
   "latestPrediction": {
-    "id": "2026-12-03:sector-radar-baseline-v0.1",
-    "generatedAt": "2026-12-03T09:16:18.666Z",
-    "asOf": "2026-12-03",
+    "id": "2026-12-04:sector-radar-baseline-v0.1",
+    "generatedAt": "2026-12-04T16:11:36.945Z",
+    "asOf": "2026-12-04",
     "model": "sector-radar-baseline-v0.1",
     "modelType": "cross-sectional heuristic baseline",
     "horizonTradingDays": 5,
@@ -11,362 +11,380 @@
     "scoreSemantics": "relative-strength score; not a calibrated probability",
     "sectors": [
       {
-        "sector": "PCB",
+        "sector": "航運",
         "rank": 1,
-        "score": 69.2,
+        "score": 68.5,
+        "signal": "強勢",
+        "coverage": 1,
+        "anchors": [
+          {
+            "symbol": "2603",
+            "asOf": "2026-12-04",
+            "close": 266.5
+          },
+          {
+            "symbol": "2609",
+            "asOf": "2026-12-04",
+            "close": 57.7
+          },
+          {
+            "symbol": "2615",
+            "asOf": "2026-12-04",
+            "close": 104
+          }
+        ]
+      },
+      {
+        "sector": "PCB",
+        "rank": 2,
+        "score": 67.1,
         "signal": "強勢",
         "coverage": 1,
         "anchors": [
           {
             "symbol": "3037",
-            "asOf": "2026-12-03",
-            "close": 826
+            "asOf": "2026-12-04",
+            "close": 788
           },
           {
             "symbol": "2368",
-            "asOf": "2026-12-03",
-            "close": 958
+            "asOf": "2026-12-04",
+            "close": 868
           },
           {
             "symbol": "3044",
-            "asOf": "2026-12-03",
-            "close": 536
+            "asOf": "2026-12-04",
+            "close": 515
           }
         ]
       },
       {
         "sector": "電子零組件",
-        "rank": 2,
-        "score": 62.5,
+        "rank": 3,
+        "score": 60.4,
         "signal": "強勢",
         "coverage": 1,
         "anchors": [
           {
             "symbol": "2308",
-            "asOf": "2026-12-03",
-            "close": 1235
+            "asOf": "2026-12-04",
+            "close": 1200
           },
           {
             "symbol": "2327",
-            "asOf": "2026-12-03",
-            "close": 399.5
+            "asOf": "2026-12-04",
+            "close": 384
           },
           {
             "symbol": "3008",
-            "asOf": "2026-12-03",
-            "close": 4650
-          }
-        ]
-      },
-      {
-        "sector": "航運",
-        "rank": 3,
-        "score": 58.7,
-        "signal": "中性",
-        "coverage": 1,
-        "anchors": [
-          {
-            "symbol": "2603",
-            "asOf": "2026-12-03",
-            "close": 269.5
-          },
-          {
-            "symbol": "2609",
-            "asOf": "2026-12-03",
-            "close": 58.3
-          },
-          {
-            "symbol": "2615",
-            "asOf": "2026-12-03",
-            "close": 106.5
+            "asOf": "2026-12-04",
+            "close": 4425
           }
         ]
       },
       {
         "sector": "半導體",
         "rank": 4,
-        "score": 56.9,
+        "score": 54.7,
         "signal": "中性",
         "coverage": 1,
         "anchors": [
           {
             "symbol": "2330",
-            "asOf": "2026-12-03",
-            "close": 2315
+            "asOf": "2026-12-04",
+            "close": 2260
           },
           {
             "symbol": "2454",
-            "asOf": "2026-12-03",
-            "close": 3995
+            "asOf": "2026-12-04",
+            "close": 3850
           },
           {
             "symbol": "2303",
-            "asOf": "2026-12-03",
-            "close": 94.7
+            "asOf": "2026-12-04",
+            "close": 91.5
           }
         ]
       },
       {
         "sector": "AI伺服器",
         "rank": 5,
-        "score": 35.8,
+        "score": 33.4,
         "signal": "弱勢",
         "coverage": 1,
         "anchors": [
           {
             "symbol": "2317",
-            "asOf": "2026-12-03",
-            "close": 228
+            "asOf": "2026-12-04",
+            "close": 223
           },
           {
             "symbol": "2382",
-            "asOf": "2026-12-03",
-            "close": 278
+            "asOf": "2026-12-04",
+            "close": 270
           },
           {
             "symbol": "3231",
-            "asOf": "2026-12-03",
-            "close": 167
+            "asOf": "2026-12-04",
+            "close": 164
           }
         ]
       },
       {
         "sector": "金融",
         "rank": 6,
-        "score": 20.3,
+        "score": 19.6,
         "signal": "弱勢",
         "coverage": 1,
         "anchors": [
           {
             "symbol": "2881",
-            "asOf": "2026-12-03",
-            "close": 136
+            "asOf": "2026-12-04",
+            "close": 130.5
           },
           {
             "symbol": "2882",
-            "asOf": "2026-12-03",
-            "close": 100.5
+            "asOf": "2026-12-04",
+            "close": 96.6
           },
           {
             "symbol": "2891",
-            "asOf": "2026-12-03",
-            "close": 65.2
+            "asOf": "2026-12-04",
+            "close": 63.6
           }
         ]
       }
     ]
   },
   "latestScore": {
-    "id": "2026-11-26:sector-radar-baseline-v0.1",
-    "scoredAt": "2026-12-03T09:17:02.150Z",
-    "asOf": "2026-11-26",
-    "targetDate": "2026-12-03",
+    "id": "2026-11-27:sector-radar-baseline-v0.1",
+    "scoredAt": "2026-12-04T16:12:23.007Z",
+    "asOf": "2026-11-27",
+    "targetDate": "2026-12-04",
     "horizonTradingDays": 5,
     "model": "sector-radar-baseline-v0.1",
     "benchmark": "TAIEX",
-    "benchmarkReturn": 0.07384792682637142,
+    "benchmarkReturn": 0.042112970157789364,
     "metrics": {
-      "directionAccuracy": 0.3333333333333333,
-      "top3HitRate": 0.3333333333333333,
+      "directionAccuracy": 0.6666666666666666,
+      "top3HitRate": 0.6666666666666666,
       "evaluatedSectors": 6
     },
     "predictedTop3": [
       "PCB",
       "航運",
-      "AI伺服器"
+      "半導體"
     ],
     "actualTop3": [
-      "PCB",
       "電子零組件",
-      "半導體"
+      "PCB",
+      "航運"
     ],
     "sectors": [
       {
         "sector": "PCB",
         "predictedRank": 1,
-        "predictedScore": 59.8,
+        "predictedScore": 66.5,
         "predictedOutperform": true,
-        "sectorReturn": 0.12370874590682807,
-        "benchmarkReturn": 0.07384792682637142,
-        "relativeReturn": 0.04986081908045664,
+        "sectorReturn": 0.07310072920896919,
+        "benchmarkReturn": 0.042112970157789364,
+        "relativeReturn": 0.030987759051179828,
         "actualOutperform": true,
         "coverage": 1,
         "members": [
           {
             "symbol": "3037",
-            "anchorClose": 643,
-            "targetClose": 826,
-            "return": 0.2846034214618973
+            "anchorClose": 646,
+            "targetClose": 788,
+            "return": 0.2198142414860682
           },
           {
             "symbol": "2368",
-            "anchorClose": 995,
-            "targetClose": 958,
-            "return": -0.03718592964824119
+            "anchorClose": 929,
+            "targetClose": 868,
+            "return": -0.06566200215285256
+          },
+          {
+            "symbol": "3044",
+            "anchorClose": 483.5,
+            "targetClose": 515,
+            "return": 0.06514994829369192
           }
         ],
-        "actualRank": 1,
+        "actualRank": 2,
         "hit": true
       },
       {
         "sector": "航運",
         "predictedRank": 2,
-        "predictedScore": 57.5,
+        "predictedScore": 52.9,
         "predictedOutperform": true,
-        "sectorReturn": 0.06301181102362197,
-        "benchmarkReturn": 0.07384792682637142,
-        "relativeReturn": -0.010836115802749458,
-        "actualOutperform": false,
+        "sectorReturn": 0.054100806830135774,
+        "benchmarkReturn": 0.042112970157789364,
+        "relativeReturn": 0.01198783667234641,
+        "actualOutperform": true,
         "coverage": 1,
         "members": [
           {
             "symbol": "2603",
-            "anchorClose": 254,
-            "targetClose": 269.5,
-            "return": 0.061023622047243986
+            "anchorClose": 249,
+            "targetClose": 266.5,
+            "return": 0.07028112449799195
+          },
+          {
+            "symbol": "2609",
+            "anchorClose": 55.4,
+            "targetClose": 57.7,
+            "return": 0.04151624548736477
           },
           {
             "symbol": "2615",
-            "anchorClose": 100,
-            "targetClose": 106.5,
-            "return": 0.06499999999999995
+            "anchorClose": 99,
+            "targetClose": 104,
+            "return": 0.05050505050505061
+          }
+        ],
+        "actualRank": 3,
+        "hit": true
+      },
+      {
+        "sector": "半導體",
+        "predictedRank": 3,
+        "predictedScore": 48.1,
+        "predictedOutperform": false,
+        "sectorReturn": 0.04286906186487364,
+        "benchmarkReturn": 0.042112970157789364,
+        "relativeReturn": 0.0007560917070842735,
+        "actualOutperform": true,
+        "coverage": 1,
+        "members": [
+          {
+            "symbol": "2330",
+            "anchorClose": 2180,
+            "targetClose": 2260,
+            "return": 0.03669724770642202
+          },
+          {
+            "symbol": "2454",
+            "anchorClose": 3680,
+            "targetClose": 3850,
+            "return": 0.04619565217391308
+          },
+          {
+            "symbol": "2303",
+            "anchorClose": 87.5,
+            "targetClose": 91.5,
+            "return": 0.04571428571428582
           }
         ],
         "actualRank": 4,
         "hit": false
       },
       {
-        "sector": "AI伺服器",
-        "predictedRank": 3,
-        "predictedScore": 55.9,
-        "predictedOutperform": true,
-        "sectorReturn": 0.014147208775433628,
-        "benchmarkReturn": 0.07384792682637142,
-        "relativeReturn": -0.059700718050937795,
-        "actualOutperform": false,
-        "coverage": 1,
-        "members": [
-          {
-            "symbol": "2317",
-            "anchorClose": 216.5,
-            "targetClose": 228,
-            "return": 0.053117782909930744
-          },
-          {
-            "symbol": "2382",
-            "anchorClose": 281,
-            "targetClose": 278,
-            "return": -0.010676156583629859
-          },
-          {
-            "symbol": "3231",
-            "anchorClose": 167,
-            "targetClose": 167,
-            "return": 0
-          }
-        ],
-        "actualRank": 5,
-        "hit": false
-      },
-      {
         "sector": "金融",
         "predictedRank": 4,
-        "predictedScore": 48.6,
+        "predictedScore": 48.1,
         "predictedOutperform": false,
-        "sectorReturn": -0.045989263963444715,
-        "benchmarkReturn": 0.07384792682637142,
-        "relativeReturn": -0.11983719078981614,
+        "sectorReturn": -0.0659071320836027,
+        "benchmarkReturn": 0.042112970157789364,
+        "relativeReturn": -0.10802010224139207,
         "actualOutperform": false,
         "coverage": 1,
         "members": [
           {
+            "symbol": "2881",
+            "anchorClose": 140,
+            "targetClose": 130.5,
+            "return": -0.06785714285714284
+          },
+          {
             "symbol": "2882",
-            "anchorClose": 104.5,
-            "targetClose": 100.5,
-            "return": -0.038277511961722466
+            "anchorClose": 102,
+            "targetClose": 96.6,
+            "return": -0.05294117647058827
           },
           {
             "symbol": "2891",
             "anchorClose": 68.9,
-            "targetClose": 65.2,
-            "return": -0.053701015965166965
+            "targetClose": 63.6,
+            "return": -0.07692307692307698
           }
         ],
         "actualRank": 6,
         "hit": true
       },
       {
-        "sector": "半導體",
+        "sector": "AI伺服器",
         "predictedRank": 5,
-        "predictedScore": 42,
+        "predictedScore": 47.2,
         "predictedOutperform": false,
-        "sectorReturn": 0.07465604176130498,
-        "benchmarkReturn": 0.07384792682637142,
-        "relativeReturn": 0.0008081149349335598,
-        "actualOutperform": true,
+        "sectorReturn": 0.0006111802592426349,
+        "benchmarkReturn": 0.042112970157789364,
+        "relativeReturn": -0.04150178989854673,
+        "actualOutperform": false,
         "coverage": 1,
         "members": [
           {
-            "symbol": "2330",
-            "anchorClose": 2145,
-            "targetClose": 2315,
-            "return": 0.07925407925407923
+            "symbol": "2317",
+            "anchorClose": 219,
+            "targetClose": 223,
+            "return": 0.0182648401826484
           },
           {
-            "symbol": "2454",
-            "anchorClose": 3705,
-            "targetClose": 3995,
-            "return": 0.07827260458839413
+            "symbol": "2382",
+            "anchorClose": 278,
+            "targetClose": 270,
+            "return": -0.02877697841726623
           },
           {
-            "symbol": "2303",
-            "anchorClose": 88.8,
-            "targetClose": 94.7,
-            "return": 0.0664414414414416
+            "symbol": "3231",
+            "anchorClose": 162,
+            "targetClose": 164,
+            "return": 0.012345679012345734
           }
         ],
-        "actualRank": 3,
-        "hit": false
+        "actualRank": 5,
+        "hit": true
       },
       {
         "sector": "電子零組件",
         "predictedRank": 6,
-        "predictedScore": 36.3,
+        "predictedScore": 36.9,
         "predictedOutperform": false,
-        "sectorReturn": 0.11008550502150889,
-        "benchmarkReturn": 0.07384792682637142,
-        "relativeReturn": 0.03623757819513747,
+        "sectorReturn": 0.0759366543721723,
+        "benchmarkReturn": 0.042112970157789364,
+        "relativeReturn": 0.033823684214382935,
         "actualOutperform": true,
         "coverage": 1,
         "members": [
           {
             "symbol": "2308",
-            "anchorClose": 1120,
-            "targetClose": 1235,
-            "return": 0.1026785714285714
+            "anchorClose": 1125,
+            "targetClose": 1200,
+            "return": 0.06666666666666665
           },
           {
             "symbol": "2327",
-            "anchorClose": 339.5,
-            "targetClose": 399.5,
-            "return": 0.17673048600883656
+            "anchorClose": 344,
+            "targetClose": 384,
+            "return": 0.11627906976744184
           },
           {
             "symbol": "3008",
-            "anchorClose": 4425,
-            "targetClose": 4650,
-            "return": 0.05084745762711873
+            "anchorClose": 4235,
+            "targetClose": 4425,
+            "return": 0.044864226682408415
           }
         ],
-        "actualRank": 2,
+        "actualRank": 1,
         "hit": false
       }
     ]
   },
   "performance": {
-    "scoredSnapshots": 73,
-    "meanDirectionAccuracy": 0.4748858447488584,
-    "meanTop3HitRate": 0.5022831050228314,
-    "latestAsOf": "2026-11-26"
+    "scoredSnapshots": 74,
+    "meanDirectionAccuracy": 0.47747747747747743,
+    "meanTop3HitRate": 0.5045045045045047,
+    "latestAsOf": "2026-11-27"
   }
 }
