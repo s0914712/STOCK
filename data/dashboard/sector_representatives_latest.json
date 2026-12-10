@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T21:59:53.005Z",
-  "asOf": "2026-12-08",
+  "generatedAt": "2026-12-10T01:01:03.535Z",
+  "asOf": "2026-12-09",
   "source": "TWSE OpenAPI v1 STOCK_DAY_ALL",
   "method": "highest same-day trade value among curated sector anchors; ties resolved by stock symbol ascending",
   "sectors": [
@@ -9,48 +9,48 @@
       "sector": "半導體",
       "symbol": "2330",
       "name": "台積電",
-      "close": 2130,
-      "tradeValue": 83293082252,
+      "close": 2120,
+      "tradeValue": 63993469736,
       "anchorCount": 3
     },
     {
       "sector": "AI伺服器",
       "symbol": "2317",
       "name": "鴻海",
-      "close": 217,
-      "tradeValue": 6743116769,
+      "close": 215.5,
+      "tradeValue": 4995599871,
       "anchorCount": 3
     },
     {
       "sector": "PCB",
       "symbol": "3037",
       "name": "欣興",
-      "close": 677,
-      "tradeValue": 21789823406,
+      "close": 670,
+      "tradeValue": 23646536041,
       "anchorCount": 3
     },
     {
       "sector": "金融",
-      "symbol": "2891",
-      "name": "中信金",
-      "close": 61.7,
-      "tradeValue": 2360994047,
+      "symbol": "2882",
+      "name": "國泰金",
+      "close": 93.6,
+      "tradeValue": 2553803229,
       "anchorCount": 3
     },
     {
       "sector": "航運",
       "symbol": "2603",
       "name": "長榮",
-      "close": 259.5,
-      "tradeValue": 2040049896,
+      "close": 263,
+      "tradeValue": 1472418030,
       "anchorCount": 3
     },
     {
       "sector": "電子零組件",
       "symbol": "2308",
       "name": "台達電",
-      "close": 1075,
-      "tradeValue": 16405155245,
+      "close": 1040,
+      "tradeValue": 11587996150,
       "anchorCount": 3
     }
   ]
