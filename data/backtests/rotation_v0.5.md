@@ -1,7 +1,7 @@
 # Sector Rotation v0.5 — parameter robustness sweep
 
-Generated: 2026-12-05T08:53:51.335Z
-Data snapshot: 2026-12-05T08:53:35.268Z (cached TWSE snapshot)
+Generated: 2026-12-12T15:28:46.439Z
+Data snapshot: 2026-12-12T15:28:17.486Z (cached TWSE snapshot)
 
 ## Why this report exists
 
@@ -31,78 +31,78 @@ changes.
 
 | Family | Members | Median CAGR | Min CAGR | Max CAGR | CAGR spread | Median Calmar | Worst Calmar | Worst DD | Both halves positive |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|:--:|
-| ma60-exit/top2/vol-scaled | 4 | 34.12% | 28.65% | 39.56% | 10.91% | 1.74 | 1.15 | -24.98% | yes |
-| ma60-exit/top1/vol-scaled | 4 | 40.54% | 29.31% | 61.32% | 32.01% | 1.28 | 0.79 | -37.33% | yes |
-| ma60-exit/top2/fixed-pct | 3 | 28.41% | 25.53% | 28.67% | 3.14% | 1.12 | 1.09 | -26.38% | yes |
-| ma120-exit/top2/vol-scaled | 4 | 33.05% | 26.97% | 39.30% | 12.32% | 1.05 | 1.00 | -32.16% | yes |
-| ma60-block/top2/vol-scaled | 4 | 31.77% | 24.17% | 38.69% | 14.52% | 1.01 | 0.75 | -34.29% | yes |
-| ma60-exit/top1/fixed-pct | 3 | 32.55% | 31.95% | 33.93% | 1.98% | 0.93 | 0.80 | -40.04% | yes |
-| ma120-exit/top2/fixed-pct | 3 | 23.75% | 18.17% | 30.25% | 12.08% | 0.88 | 0.63 | -31.44% | yes |
-| ma120-exit/top1/vol-scaled | 4 | 40.12% | 34.38% | 55.40% | 21.02% | 0.84 | 0.74 | -51.85% | no |
-| ma60-block/top1/vol-scaled | 4 | 34.83% | 11.04% | 42.67% | 31.63% | 0.80 | 0.26 | -54.23% | no |
-| ma120-exit/top1/fixed-pct | 3 | 29.78% | 11.87% | 41.13% | 29.26% | 0.72 | 0.25 | -47.64% | no |
-| none/top2/vol-scaled | 4 | 29.05% | 17.52% | 33.28% | 15.76% | 0.66 | 0.38 | -46.62% | yes |
-| ma60-block/top2/fixed-pct | 3 | 22.63% | 18.65% | 25.32% | 6.67% | 0.61 | 0.53 | -37.50% | yes |
-| none/top2/fixed-pct | 3 | 24.37% | 16.03% | 38.43% | 22.40% | 0.49 | 0.35 | -50.10% | yes |
-| none/top1/fixed-pct | 3 | 30.62% | 1.52% | 30.66% | 29.14% | 0.44 | 0.03 | -69.13% | no |
-| ma60-block/top1/fixed-pct | 3 | 18.55% | 4.86% | 35.73% | 30.87% | 0.38 | 0.10 | -50.71% | no |
-| none/top1/vol-scaled | 4 | 16.39% | 7.40% | 25.99% | 18.59% | 0.25 | 0.10 | -71.08% | no |
+| ma60-exit/top2/vol-scaled | 4 | 33.12% | 28.29% | 39.12% | 10.83% | 1.67 | 1.21 | -23.44% | yes |
+| ma60-exit/top1/vol-scaled | 4 | 39.88% | 28.09% | 57.16% | 29.07% | 1.38 | 0.77 | -36.31% | yes |
+| ma60-exit/top2/fixed-pct | 3 | 27.50% | 25.61% | 28.34% | 2.73% | 1.14 | 1.08 | -25.54% | yes |
+| ma60-exit/top1/fixed-pct | 3 | 31.99% | 31.31% | 32.82% | 1.51% | 0.92 | 0.89 | -36.13% | yes |
+| ma120-exit/top2/vol-scaled | 4 | 30.90% | 23.27% | 39.49% | 16.22% | 0.90 | 0.75 | -35.18% | yes |
+| ma60-block/top2/vol-scaled | 4 | 29.85% | 22.77% | 35.85% | 13.08% | 0.86 | 0.68 | -36.70% | yes |
+| ma120-exit/top1/vol-scaled | 4 | 39.10% | 32.00% | 53.96% | 21.96% | 0.81 | 0.73 | -51.06% | no |
+| ma60-block/top1/vol-scaled | 4 | 32.75% | 10.00% | 45.62% | 35.62% | 0.74 | 0.24 | -53.48% | no |
+| ma120-exit/top1/fixed-pct | 3 | 28.56% | 12.20% | 39.95% | 27.75% | 0.71 | 0.28 | -43.60% | no |
+| ma120-exit/top2/fixed-pct | 3 | 21.63% | 16.79% | 30.16% | 13.36% | 0.71 | 0.55 | -30.53% | yes |
+| none/top2/fixed-pct | 3 | 25.27% | 11.18% | 27.35% | 16.18% | 0.57 | 0.22 | -51.90% | yes |
+| ma60-block/top2/fixed-pct | 3 | 20.73% | 18.69% | 22.60% | 3.90% | 0.53 | 0.53 | -39.64% | yes |
+| none/top2/vol-scaled | 4 | 21.51% | 9.98% | 29.38% | 19.40% | 0.46 | 0.21 | -51.04% | no |
+| none/top1/fixed-pct | 3 | 26.73% | -3.61% | 28.93% | 32.54% | 0.39 | -0.06 | -68.46% | no |
+| ma60-block/top1/fixed-pct | 3 | 17.56% | 5.67% | 34.45% | 28.78% | 0.36 | 0.11 | -50.71% | yes |
+| none/top1/vol-scaled | 4 | 14.38% | 4.54% | 22.63% | 18.09% | 0.22 | 0.07 | -70.61% | no |
 
 ## Best fifteen configurations by Calmar
 
 | Config | Net return | CAGR | Max DD | Calmar | Sharpe | Trades | Exposure | Years > TAIEX |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| ma60-exit/top1/vol-3 | 897.31% | 61.32% | -27.58% | 2.22 | 1.68 | 63 | 67.24% | 5/6 |
-| ma60-exit/top2/vol-4 | 387.88% | 39.03% | -18.86% | 2.07 | 1.56 | 103 | 66.63% | 5/6 |
-| ma60-exit/top2/vol-3 | 396.80% | 39.56% | -19.17% | 2.06 | 1.58 | 116 | 66.63% | 4/6 |
-| ma60-exit/top1/vol-4 | 529.05% | 46.58% | -32.49% | 1.43 | 1.34 | 56 | 67.33% | 5/6 |
-| ma60-exit/top2/vol-6 | 242.92% | 29.20% | -20.53% | 1.42 | 1.31 | 90 | 67.00% | 4/6 |
-| ma120-exit/top2/vol-4 | 392.35% | 39.30% | -29.80% | 1.32 | 1.39 | 97 | 72.69% | 3/6 |
-| ma60-block/top2/vol-6 | 382.14% | 38.69% | -29.41% | 1.32 | 1.30 | 49 | 81.39% | 2/6 |
-| ma60-exit/top2/fixed-08 | 198.46% | 25.53% | -21.45% | 1.19 | 1.17 | 105 | 66.91% | 4/6 |
-| ma120-exit/top1/vol-4 | 733.33% | 55.40% | -47.07% | 1.18 | 1.40 | 51 | 73.27% | 3/6 |
-| ma60-exit/top2/vol-5 | 235.88% | 28.65% | -24.98% | 1.15 | 1.27 | 94 | 66.75% | 4/6 |
-| ma60-exit/top1/vol-5 | 316.11% | 34.51% | -30.57% | 1.13 | 1.13 | 52 | 67.16% | 4/6 |
-| ma60-exit/top2/fixed-12 | 232.84% | 28.41% | -25.43% | 1.12 | 1.24 | 89 | 67.00% | 4/6 |
-| ma120-exit/top2/vol-6 | 330.57% | 35.47% | -32.16% | 1.10 | 1.30 | 76 | 72.94% | 2/6 |
-| ma60-exit/top2/fixed-10 | 236.17% | 28.67% | -26.38% | 1.09 | 1.28 | 92 | 66.50% | 4/6 |
-| ma60-block/top2/vol-3 | 253.14% | 30.00% | -28.97% | 1.04 | 1.20 | 83 | 78.59% | 3/6 |
+| ma60-exit/top2/vol-4 | 389.44% | 39.12% | -16.31% | 2.40 | 1.56 | 102 | 66.21% | 5/6 |
+| ma60-exit/top1/vol-3 | 779.64% | 57.16% | -27.58% | 2.07 | 1.60 | 62 | 66.83% | 5/6 |
+| ma60-exit/top2/vol-3 | 369.31% | 37.91% | -19.17% | 1.98 | 1.53 | 115 | 66.17% | 4/6 |
+| ma60-exit/top1/vol-4 | 501.39% | 45.21% | -31.36% | 1.44 | 1.31 | 56 | 66.91% | 5/6 |
+| ma60-exit/top2/vol-6 | 231.41% | 28.29% | -20.65% | 1.37 | 1.28 | 90 | 66.58% | 4/6 |
+| ma120-exit/top2/vol-4 | 395.69% | 39.49% | -29.21% | 1.35 | 1.39 | 96 | 72.28% | 3/6 |
+| ma60-exit/top1/vol-5 | 316.81% | 34.55% | -26.29% | 1.31 | 1.14 | 52 | 66.75% | 4/6 |
+| ma60-exit/top2/fixed-08 | 199.41% | 25.61% | -19.59% | 1.31 | 1.18 | 104 | 66.50% | 4/6 |
+| ma60-exit/top2/vol-5 | 231.75% | 28.32% | -23.44% | 1.21 | 1.26 | 94 | 66.34% | 4/6 |
+| ma120-exit/top1/vol-4 | 696.69% | 53.96% | -46.18% | 1.17 | 1.38 | 51 | 72.85% | 3/6 |
+| ma60-exit/top2/fixed-10 | 232.03% | 28.34% | -24.87% | 1.14 | 1.28 | 92 | 66.09% | 4/6 |
+| ma60-exit/top2/fixed-12 | 221.66% | 27.50% | -25.54% | 1.08 | 1.22 | 89 | 66.58% | 4/6 |
+| ma60-block/top2/vol-6 | 336.43% | 35.85% | -33.98% | 1.06 | 1.24 | 49 | 79.74% | 2/6 |
+| ma60-exit/top1/fixed-08 | 291.55% | 32.82% | -31.60% | 1.04 | 1.11 | 58 | 67.16% | 4/6 |
+| ma60-block/top1/vol-5 | 509.52% | 45.62% | -44.03% | 1.04 | 1.30 | 36 | 75.17% | 3/6 |
 
 ## Half-sample stability
 
 A configuration that only works in one half of the window is not a strategy.
 
-Split at 2024-06-07.
+Split at 2024-06-17.
 
 | Config | H1 return | H1 excess | H2 return | H2 excess |
 |---|---:|---:|---:|---:|
-| ma60-exit/top1/vol-3 | 200.49% | 176.91% | 235.80% | 148.40% |
-| ma60-exit/top2/vol-4 | 72.64% | 49.06% | 208.83% | 121.42% |
-| ma60-exit/top2/vol-3 | 80.51% | 56.93% | 211.37% | 123.97% |
-| ma60-exit/top1/vol-4 | 111.57% | 88.00% | 200.81% | 113.41% |
-| ma60-exit/top2/vol-6 | 49.34% | 25.76% | 151.12% | 63.72% |
-| ma120-exit/top2/vol-4 | 81.35% | 57.77% | 207.54% | 120.13% |
-| ma60-block/top2/vol-6 | 46.92% | 23.34% | 284.83% | 197.43% |
-| ma60-exit/top2/fixed-08 | 36.23% | 12.65% | 139.98% | 52.58% |
-| ma120-exit/top1/vol-4 | 78.89% | 55.31% | 371.30% | 283.90% |
-| ma60-exit/top2/vol-5 | 36.41% | 12.83% | 168.98% | 81.58% |
-| ma60-exit/top1/vol-5 | 77.72% | 54.14% | 136.89% | 49.49% |
-| ma60-exit/top2/fixed-12 | 40.33% | 16.76% | 166.05% | 78.64% |
-| ma120-exit/top2/vol-6 | 16.61% | -6.97% | 294.50% | 207.09% |
-| ma60-exit/top2/fixed-10 | 33.15% | 9.58% | 175.78% | 88.38% |
-| ma60-block/top2/vol-3 | 65.13% | 41.55% | 135.37% | 47.96% |
+| ma60-exit/top2/vol-4 | 63.59% | 36.98% | 226.46% | 162.81% |
+| ma60-exit/top1/vol-3 | 141.38% | 114.77% | 370.49% | 306.84% |
+| ma60-exit/top2/vol-3 | 64.09% | 37.48% | 226.98% | 163.33% |
+| ma60-exit/top1/vol-4 | 84.22% | 57.60% | 321.39% | 257.74% |
+| ma60-exit/top2/vol-6 | 36.31% | 9.70% | 167.70% | 104.05% |
+| ma120-exit/top2/vol-4 | 76.48% | 49.87% | 225.10% | 161.45% |
+| ma60-exit/top1/vol-5 | 62.13% | 35.51% | 231.85% | 168.20% |
+| ma60-exit/top2/fixed-08 | 31.99% | 5.38% | 155.59% | 91.95% |
+| ma60-exit/top2/vol-5 | 27.27% | 0.65% | 186.01% | 122.37% |
+| ma120-exit/top1/vol-4 | 55.76% | 29.15% | 560.22% | 496.57% |
+| ma60-exit/top2/fixed-10 | 24.23% | -2.38% | 193.24% | 129.60% |
+| ma60-exit/top2/fixed-12 | 31.20% | 4.59% | 179.70% | 116.05% |
+| ma60-block/top2/vol-6 | 23.47% | -3.14% | 297.66% | 234.02% |
+| ma60-exit/top1/fixed-08 | 30.91% | 4.29% | 286.08% | 222.43% |
+| ma60-block/top1/vol-5 | 118.89% | 92.28% | 259.43% | 195.79% |
 
 ## v0.4 incumbents, same measurement
 
 | Config | Net return | CAGR | Max DD | Calmar | Years > TAIEX |
 |---|---:|---:|---:|---:|---:|
-| v0.4 fixed 20/20 | 623.06% | 50.88% | -41.67% | 1.22 | 1/6 |
-| v0.4 TP20 + trail 8% | 261.39% | 30.62% | -69.13% | 0.44 | 2/6 |
-| v0.4 TP20 + trail 10% | 261.88% | 30.66% | -56.04% | 0.55 | 3/6 |
+| v0.4 fixed 20/20 | 121.58% | 17.99% | -58.95% | 0.31 | 1/6 |
+| v0.4 TP20 + trail 8% | 212.43% | 26.73% | -68.46% | 0.39 | 2/6 |
+| v0.4 TP20 + trail 10% | 239.45% | 28.93% | -46.22% | 0.63 | 3/6 |
 
 ## Promotion decision
 
-**Shadow candidate:** `ma60-exit/top2/vol-6` (family `ma60-exit/top2/vol-scaled`).
+**Shadow candidate:** `ma60-exit/top2/vol-5` (family `ma60-exit/top2/vol-scaled`).
 
 Selected as the median parameter of the most robust family. This is a forward-shadow candidate, not an approved champion; promotion still requires matured out-of-sample evidence.
 
@@ -110,13 +110,14 @@ Selected as the median parameter of the most robust family. This is a forward-sh
 
 | Family | Reasons |
 |---|---|
-| ma60-block/top1/vol-scaled | worst-member Calmar below 0.5 |
+| ma60-block/top1/vol-scaled | CAGR spread 35.6pp exceeds 35pp; worst-member Calmar below 0.5; median Calmar below 0.8 |
 | ma120-exit/top1/fixed-pct | worst-member Calmar below 0.5; median Calmar below 0.8 |
-| none/top2/vol-scaled | worst-member Calmar below 0.5; median Calmar below 0.8 |
-| ma60-block/top2/fixed-pct | median Calmar below 0.8 |
+| ma120-exit/top2/fixed-pct | median Calmar below 0.8 |
 | none/top2/fixed-pct | worst-member Calmar below 0.5; median Calmar below 0.8 |
+| ma60-block/top2/fixed-pct | median Calmar below 0.8 |
+| none/top2/vol-scaled | worst-member Calmar below 0.5; median Calmar below 0.8 |
 | none/top1/fixed-pct | worst-member Calmar below 0.5; median Calmar below 0.8 |
-| ma60-block/top1/fixed-pct | worst-member Calmar below 0.5; median Calmar below 0.8; a member is negative in the second half |
+| ma60-block/top1/fixed-pct | worst-member Calmar below 0.5; median Calmar below 0.8 |
 | none/top1/vol-scaled | worst-member Calmar below 0.5; median Calmar below 0.8 |
 
 ## Gate thresholds
