@@ -1,9 +1,9 @@
 {
   "version": "v0.3.1",
   "latestPrediction": {
-    "id": "2026-12-15:sector-challenger-v0.3.1",
-    "generatedAt": "2026-12-16T03:03:24.007324+00:00",
-    "asOf": "2026-12-15",
+    "id": "2026-12-16:sector-challenger-v0.3.1",
+    "generatedAt": "2026-12-16T18:11:43.324244+00:00",
+    "asOf": "2026-12-16",
     "version": "v0.3.1",
     "target": "P(5d sector return > 5d TAIEX return)",
     "models": [
@@ -16,160 +16,160 @@
     "sectors": [
       {
         "sector": "半導體",
-        "baselineRawScore": 0.4519687797654172,
-        "baseline": 0.460580327983012,
-        "lightgbm": 0.3478128221706719,
-        "xgboost": 0.3627338409423828,
-        "baselineRank": 3,
-        "lightgbmRank": 4,
+        "baselineRawScore": 0.5559460954866059,
+        "baseline": 0.47249199467235575,
+        "lightgbm": 0.3435857114099837,
+        "xgboost": 0.37985724210739136,
+        "baselineRank": 2,
+        "lightgbmRank": 5,
         "xgboostRank": 5
       },
       {
         "sector": "AI伺服器",
-        "baselineRawScore": 0.6499600015008657,
-        "baseline": 0.4832896561893026,
-        "lightgbm": 0.2689841787836003,
-        "xgboost": 0.2523293197154999,
-        "baselineRank": 2,
-        "lightgbmRank": 5,
+        "baselineRawScore": 0.680377494128026,
+        "baseline": 0.4867869912052046,
+        "lightgbm": 0.23084319473974343,
+        "xgboost": 0.27856335043907166,
+        "baselineRank": 1,
+        "lightgbmRank": 6,
         "xgboostRank": 6
       },
       {
         "sector": "PCB",
-        "baselineRawScore": 0.3904611145570812,
-        "baseline": 0.4535542556400811,
-        "lightgbm": 0.6613753405474805,
-        "xgboost": 0.48072385787963867,
-        "baselineRank": 5,
-        "lightgbmRank": 1,
-        "xgboostRank": 2
+        "baselineRawScore": 0.40933160757744147,
+        "baseline": 0.4557080126380578,
+        "lightgbm": 0.6071137388723528,
+        "xgboost": 0.46734514832496643,
+        "baselineRank": 6,
+        "lightgbmRank": 2,
+        "xgboostRank": 3
       },
       {
         "sector": "金融",
-        "baselineRawScore": 0.4048736116112456,
-        "baseline": 0.4551990530604991,
-        "lightgbm": 0.5767387919789043,
-        "xgboost": 0.5807193517684937,
+        "baselineRawScore": 0.4366193103379128,
+        "baseline": 0.45882536718623346,
+        "lightgbm": 0.5869784166988143,
+        "xgboost": 0.5623294115066528,
         "baselineRank": 4,
-        "lightgbmRank": 2,
+        "lightgbmRank": 3,
         "xgboostRank": 1
       },
       {
         "sector": "航運",
-        "baselineRawScore": 0.705294449613108,
-        "baseline": 0.4896528665525057,
-        "lightgbm": 0.265185770033628,
-        "xgboost": 0.36386552453041077,
-        "baselineRank": 1,
-        "lightgbmRank": 6,
+        "baselineRawScore": 0.42037768889193533,
+        "baseline": 0.45696951586489293,
+        "lightgbm": 0.3609171343145863,
+        "xgboost": 0.4110693335533142,
+        "baselineRank": 5,
+        "lightgbmRank": 4,
         "xgboostRank": 4
       },
       {
         "sector": "電子零組件",
-        "baselineRawScore": 0.38504007486691993,
-        "baseline": 0.45293585068302367,
-        "lightgbm": 0.48940919838217867,
-        "xgboost": 0.4500586986541748,
-        "baselineRank": 6,
-        "lightgbmRank": 3,
-        "xgboostRank": 3
+        "baselineRawScore": 0.4906545075060921,
+        "baseline": 0.4650076495424458,
+        "lightgbm": 0.6369120131848096,
+        "xgboost": 0.46799927949905396,
+        "baselineRank": 3,
+        "lightgbmRank": 1,
+        "xgboostRank": 2
       }
     ]
   },
   "latestScore": {
-    "id": "2026-12-08:sector-challenger-v0.3.1",
-    "asOf": "2026-12-08",
-    "targetDate": "2026-12-15",
+    "id": "2026-12-09:sector-challenger-v0.3.1",
+    "asOf": "2026-12-09",
+    "targetDate": "2026-12-16",
     "models": {
       "baseline": {
-        "brier": 0.23380725945623612,
-        "logloss": 0.6606163706007094,
-        "rocAuc": 0.888888888888889,
-        "top1Hit": 1,
-        "top3HitRate": 0.6666666666666666
+        "brier": 0.264658817894207,
+        "logloss": 0.7225770701977506,
+        "rocAuc": 0.33333333333333337,
+        "top1Hit": 0,
+        "top3HitRate": 0.3333333333333333
       },
       "lightgbm": {
-        "brier": 0.20402849526047354,
-        "logloss": 0.5936008411496787,
-        "rocAuc": 0.7777777777777778,
+        "brier": 0.2979597669582641,
+        "logloss": 0.8832765636116234,
+        "rocAuc": 0.5555555555555556,
         "top1Hit": 1,
         "top3HitRate": 0.6666666666666666
       },
       "xgboost": {
-        "brier": 0.2971765875543295,
-        "logloss": 0.7847823715860937,
-        "rocAuc": 0.33333333333333337,
+        "brier": 0.3126996269543775,
+        "logloss": 0.8517107668213937,
+        "rocAuc": 0.22222222222222224,
         "top1Hit": 0,
         "top3HitRate": 0.3333333333333333
       }
     },
-    "winnerByBrier": "lightgbm",
+    "winnerByBrier": "baseline",
     "actual": [
       {
         "sector": "半導體",
-        "outperformedTaiex": 0,
-        "sectorForward5": -0.09192606870414866,
-        "taiexForward5": -0.0737553945538385
+        "outperformedTaiex": 1,
+        "sectorForward5": -0.03953626833709256,
+        "taiexForward5": -0.04573180280530087
       },
       {
         "sector": "AI伺服器",
         "outperformedTaiex": 1,
-        "sectorForward5": -0.06463918437850713,
-        "taiexForward5": -0.0737553945538385
+        "sectorForward5": -0.03779564264342979,
+        "taiexForward5": -0.04573180280530087
       },
       {
         "sector": "PCB",
         "outperformedTaiex": 0,
-        "sectorForward5": -0.13265206079886085,
-        "taiexForward5": -0.0737553945538385
+        "sectorForward5": -0.1014335865675849,
+        "taiexForward5": -0.04573180280530087
       },
       {
         "sector": "金融",
         "outperformedTaiex": 1,
-        "sectorForward5": -0.07226355933531144,
-        "taiexForward5": -0.0737553945538385
+        "sectorForward5": -0.0433353535437205,
+        "taiexForward5": -0.04573180280530087
       },
       {
         "sector": "航運",
-        "outperformedTaiex": 1,
-        "sectorForward5": -0.04019544398482396,
-        "taiexForward5": -0.0737553945538385
+        "outperformedTaiex": 0,
+        "sectorForward5": -0.07029567924886164,
+        "taiexForward5": -0.04573180280530087
       },
       {
         "sector": "電子零組件",
         "outperformedTaiex": 0,
-        "sectorForward5": -0.10241763981811913,
-        "taiexForward5": -0.0737553945538385
+        "sectorForward5": -0.05902183022969539,
+        "taiexForward5": -0.04573180280530087
       }
     ]
   },
   "performance": {
-    "scoredSnapshots": 80,
+    "scoredSnapshots": 81,
     "models": {
       "baseline": {
-        "meanBrier": 0.25121821937091093,
-        "meanLogloss": 0.6955943221598393,
-        "meanRocAuc": 0.45086805555555565,
-        "top1HitRate": 0.425,
-        "meanTop3HitRate": 0.4416666666666666
+        "meanBrier": 0.2513841526860134,
+        "meanLogloss": 0.6959274425059863,
+        "meanRocAuc": 0.4494170096021949,
+        "top1HitRate": 0.41975308641975306,
+        "meanTop3HitRate": 0.4403292181069959
       },
       "lightgbm": {
-        "meanBrier": 0.28198969130116197,
-        "meanLogloss": 0.7821606313852988,
-        "meanRocAuc": 0.4543749999999999,
-        "top1HitRate": 0.3625,
-        "meanTop3HitRate": 0.45
+        "meanBrier": 0.28218685272902744,
+        "meanLogloss": 0.7834089762275991,
+        "meanRocAuc": 0.4556241426611796,
+        "top1HitRate": 0.37037037037037035,
+        "meanTop3HitRate": 0.45267489711934156
       },
       "xgboost": {
-        "meanBrier": 0.2812673068817649,
-        "meanLogloss": 0.777953920895442,
-        "meanRocAuc": 0.43607638888888883,
-        "top1HitRate": 0.4,
-        "meanTop3HitRate": 0.4458333333333333
+        "meanBrier": 0.28165536021599463,
+        "meanLogloss": 0.7788644992402067,
+        "meanRocAuc": 0.43343621399176946,
+        "top1HitRate": 0.3950617283950617,
+        "meanTop3HitRate": 0.4444444444444444
       }
     },
     "brierWins": {
-      "baseline": 53,
+      "baseline": 54,
       "lightgbm": 21,
       "xgboost": 6
     }
