@@ -1,6 +1,6 @@
 {
   "version": "v0.3.1",
-  "generatedAt": "2026-12-20T07:49:29.368999+00:00",
+  "generatedAt": "2026-12-27T08:27:28.775227+00:00",
   "featureNames": [
     "momentum5",
     "momentum10",
@@ -20,27 +20,27 @@
   ],
   "label": "P(5d sector return > 5d TAIEX return)",
   "horizonTradingDays": 5,
-  "matureSamples": 2425,
-  "dateCount": 556,
-  "trainedThrough": "2026-12-11",
-  "labelThrough": "2026-12-18",
-  "validationSplitDate": "2026-06-30",
-  "validationSamples": 628,
+  "matureSamples": 2625,
+  "dateCount": 606,
+  "trainedThrough": "2026-12-17",
+  "labelThrough": "2026-12-24",
+  "validationSplitDate": "2026-06-22",
+  "validationSamples": 701,
   "validation": {
     "baseline": {
-      "brier": 0.2515851900117481,
-      "logloss": 0.6963373827548773,
-      "rocAuc": 0.49256097560975604
+      "brier": 0.2499188514638166,
+      "logloss": 0.692982906911903,
+      "rocAuc": 0.4846972176759411
     },
     "lightgbm": {
-      "brier": 0.29485280351498067,
-      "logloss": 0.8010207490097536,
-      "rocAuc": 0.47365853658536583
+      "brier": 0.29065556972391243,
+      "logloss": 0.790306498126448,
+      "rocAuc": 0.4732937806873977
     },
     "xgboost": {
-      "brier": 0.283282995223999,
-      "logloss": 0.7705724835395813,
-      "rocAuc": 0.458780487804878
+      "brier": 0.2840401530265808,
+      "logloss": 0.7710580825805664,
+      "rocAuc": 0.4592962356792144
     }
   }
 }
