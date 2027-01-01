@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T17:59:54.274Z",
-  "tradingDate": "2026-12-30",
+  "generatedAt": "2027-01-01T18:23:30.746Z",
+  "tradingDate": "2026-12-31",
   "modelVersion": "tw-fear-greed-v0.1",
-  "status": "complete",
-  "score": 48.5,
-  "label": "中性",
+  "status": "partial",
+  "score": null,
+  "label": null,
   "coverage": {
-    "available": 9,
+    "available": 5,
     "total": 9,
-    "complete": true,
-    "missing": []
+    "complete": false,
+    "missing": [
+      "optionVolatility",
+      "putCallRatio",
+      "usdTwd",
+      "foreignFutures"
+    ]
   },
   "consensus": {
-    "extremeFear": 2,
-    "extremeGreed": 3
+    "extremeFear": 0,
+    "extremeGreed": 2
   },
   "signals": [
     {
       "key": "optionVolatility",
-      "status": "ok",
-      "value": 38.08,
-      "asOf": "2026-12-30",
+      "status": "unavailable",
+      "value": null,
+      "asOf": null,
       "source": "TAIFEX",
-      "frequency": "daily",
-      "sourceUrl": "https://www.taifex.com.tw/file/taifex/Dailydownload/vix/log2data_eng/202612new.txt",
-      "components": {
-        "date": "2026-12-30",
-        "close": 38.08,
-        "lastMinuteAverage": 38.08
-      },
+      "error": "https://www.taifex.com.tw/file/taifex/Dailydownload/vix/log2data_eng/202611new.txt: HTTP 403",
       "label": "選擇權波動率",
       "unit": "index",
       "description": "TAIFEX 臺指選擇權波動率最後一分鐘平均值",
-      "score": 6.4,
+      "score": null,
       "anchors": {
         "fear": 40,
         "greed": 10
@@ -41,25 +40,15 @@
     },
     {
       "key": "putCallRatio",
-      "status": "ok",
-      "value": 45.84,
-      "asOf": "2026-12-30",
+      "status": "unavailable",
+      "value": null,
+      "asOf": null,
       "source": "TAIFEX",
-      "frequency": "daily",
-      "sourceUrl": "https://www.taifex.com.tw/enl/eng3/pcRatio",
-      "components": {
-        "date": "2026-12-30",
-        "putVolume": 238720,
-        "callVolume": 326291,
-        "volumeRatioPercent": 73.16,
-        "putOpenInterest": 31962,
-        "callOpenInterest": 69723,
-        "openInterestRatioPercent": 45.84
-      },
+      "error": "https://www.taifex.com.tw/enl/eng3/pcRatio: HTTP 403",
       "label": "賣權／買權比率",
       "unit": "%",
       "description": "TXO 賣權／買權未平倉量比率；比率升高代表避險需求增加",
-      "score": 100,
+      "score": null,
       "anchors": {
         "fear": 130,
         "greed": 70
@@ -67,21 +56,15 @@
     },
     {
       "key": "usdTwd",
-      "status": "ok",
-      "value": 0.32480344838052844,
-      "asOf": "2026-12-30",
+      "status": "unavailable",
+      "value": null,
+      "asOf": null,
       "source": "TAIFEX",
-      "frequency": "daily",
-      "sourceUrl": "https://www.taifex.com.tw/enl/eng3/dailyFXRate",
-      "components": {
-        "usdTwd": 33.05,
-        "baseDate": "2026-12-01",
-        "baseUsdTwd": 32.943
-      },
+      "error": "https://www.taifex.com.tw/enl/eng3/dailyFXRate: HTTP 403",
       "label": "美元／新台幣匯率",
       "unit": "20D %",
       "description": "USD/NTD 二十個觀測日變動率；新台幣貶值為恐懼方向",
-      "score": 44.6,
+      "score": null,
       "anchors": {
         "fear": 3,
         "greed": -3
@@ -90,21 +73,21 @@
     {
       "key": "marginMaintenance",
       "status": "ok",
-      "value": 159.36477655672084,
-      "asOf": "2026-12-30",
+      "value": 159.2727208269194,
+      "asOf": "2026-12-31",
       "source": "TWSE (derived)",
       "frequency": "daily",
       "sourceUrl": "https://www.twse.com.tw/exchangeReport/MI_MARGN",
       "method": "sum(margin balance trading units × close) / total margin financing amount × 100",
       "components": {
-        "financedMarketValueThousand": 669760513.74,
-        "marginAmountThousand": 420268850,
-        "pricedPositions": 1242
+        "financedMarketValueThousand": 671941299.57,
+        "marginAmountThousand": 421880970,
+        "pricedPositions": 1248
       },
       "label": "融資維持率代理值",
       "unit": "%",
       "description": "上市融資股票市值／上市融資金額的市場代理值",
-      "score": 32.6,
+      "score": 32.5,
       "anchors": {
         "fear": 130,
         "greed": 220
@@ -112,22 +95,15 @@
     },
     {
       "key": "foreignFutures",
-      "status": "ok",
-      "value": -102910,
-      "asOf": "2026-12-31",
+      "status": "unavailable",
+      "value": null,
+      "asOf": null,
       "source": "TAIFEX",
-      "frequency": "daily",
-      "sourceUrl": "https://www.taifex.com.tw/enl/eng3/futContractsDate",
-      "components": {
-        "date": "2026-12-31",
-        "longOpenInterest": 5063,
-        "shortOpenInterest": 107973,
-        "netOpenInterest": -102910
-      },
+      "error": "https://www.taifex.com.tw/enl/eng3/futContractsDate: HTTP 403",
       "label": "境外機構期貨持倉",
       "unit": "contracts",
       "description": "外資在臺股期貨（TX）的淨未平倉口數",
-      "score": 0,
+      "score": null,
       "anchors": {
         "fear": -60000,
         "greed": 30000
@@ -136,22 +112,22 @@
     {
       "key": "marketBreadth",
       "status": "ok",
-      "value": 54.037267080745345,
-      "asOf": "2026-12-30",
+      "value": 57.378740970072236,
+      "asOf": "2026-12-31",
       "source": "TWSE OpenAPI",
       "frequency": "daily",
       "sourceUrl": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
       "components": {
-        "advancing": 522,
-        "declining": 444,
-        "unchanged": 129,
+        "advancing": 556,
+        "declining": 413,
+        "unchanged": 126,
         "universe": 1095,
-        "advanceSharePercent": 54.037267080745345
+        "advanceSharePercent": 57.378740970072236
       },
       "label": "市場廣度",
       "unit": "%",
       "description": "上市普通股上漲家數占上漲與下跌家數合計",
-      "score": 56.7,
+      "score": 62.3,
       "anchors": {
         "fear": 20,
         "greed": 80
@@ -160,20 +136,20 @@
     {
       "key": "marginShortRatio",
       "status": "ok",
-      "value": 2.4769283234054322,
-      "asOf": "2026-12-30",
+      "value": 2.4721609713280293,
+      "asOf": "2026-12-31",
       "source": "TWSE",
       "frequency": "daily",
       "sourceUrl": "https://www.twse.com.tw/exchangeReport/MI_MARGN",
       "method": "short balance trading units / margin balance trading units × 100",
       "components": {
-        "shortBalanceUnits": 211361,
-        "marginBalanceUnits": 8533190
+        "shortBalanceUnits": 211291,
+        "marginBalanceUnits": 8546814
       },
       "label": "融券／融資餘額比",
       "unit": "%",
       "description": "上市融券餘額／融資餘額；空頭占比升高為恐懼方向",
-      "score": 78.9,
+      "score": 79,
       "anchors": {
         "fear": 8,
         "greed": 1
